@@ -1,7 +1,7 @@
 {
   "name": "c_cpe_template",
   "version": "1.0.0",
-  "description": "Course Template",
+    "description": "SAP CAP logistics service on SAP BTP with SAP HANA Cloud",
   "dependencies": {
     "@cap-js/hana": "2.5.1",
     "@sap/cds": "9.6.1",
